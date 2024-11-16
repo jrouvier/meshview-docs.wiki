@@ -29,6 +29,7 @@ Each remote node is in it's own json object identified by the node's id `1129836
 
 * `hours=N`: Number of hours of history to count packets over.  Defaults to `24`.  May be a floating point number, such as `0.5` to look back over the last 30 minutes
 * `csv`: When specified, returns a CSV file instead of JSON.
+* `html`: When specified, returns a HTML table instead of JSON.
 * `names`: Causes the output to be annotated with a `peer` object containing the name of nodes, for example:   
 ```json
 "2733366428": {

@@ -1,5 +1,3 @@
-# Node SNR & RSSI
-
 **`/api/v1/<region>/node/<node_id>/snr`**  
 **`/api/v1/node/<node_id>/snr`**  
 
